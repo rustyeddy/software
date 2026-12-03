@@ -2,8 +2,8 @@
 
 * Overview
 
-This is the living outline of a software course that I plan to sell.
-We will refine it as lessons are developed and reviewed. It
+This is the living outline of a free, short course on delivering
+software. We will refine it as lessons are developed and reviewed. It
 is for anyone responsible for a team of developers delivering
 production software to customers and clients: managers (such as a
 small-company CTO), team leads, and senior developers who own
@@ -34,26 +34,54 @@ AI is treated as a working part of the development process, not a side
 topic. The course teaches how to configure, manage, and interact with
 AIs as well as humans at each stage, from planning through production.
 
-Students should leave with tangible, reusable assets: examples,
-checklists, templates, or working project artifacts as appropriate.
-Choose specific assets during lesson development rather than fixing
-all of them in this outline. See [[file:lesson-process.org][Lesson development process]].
+Students should leave with tangible, reusable assets: checklists,
+templates and worked examples they can download and use on their own
+projects. Choose specific assets during lesson development rather than
+fixing all of them in this outline. See [[file:lesson-process.org][Lesson development process]].
 
-* Lessons and Modules
+* Format
 
-** TODO Intro
-What this course is all about: discusses first principles of building
-production quality software with a modern human and/or AI team.  This
-course can be used as a blueprint for anybody responsible for
-delivering quality software to customers.
+Keep it small. The course should be finishable while working full time
+and still be worth a lead's evening.
+
+- *Free.* No paywall. If the free version earns real demand (signups,
+  replies, downloads), an expanded version can come later.
+- *One lesson per module, nine lessons in all.* Each lesson covers its
+  module's topics at the level a lead needs, roughly 1,500–2,500 words.
+  The topic lists under each module are what the lesson covers, not
+  separate lessons.
+- *Link to the deep articles instead of repeating them.* Many topics
+  already have a full article in the rustyeddy.com =/software/= section
+  (listed per module below). The lesson summarizes the practice and
+  links to the article. Never copy an article into a lesson: two pages
+  saying the same thing compete in search and have to be maintained
+  twice.
+- *One downloadable asset per lesson where it earns its place*
+  (template, checklist or worksheet). The candidates below are
+  proposals, not commitments.
+- *Text first.* Screencasts or video only in a later version, if ever.
+- *Released one lesson at a time* and sent to the newsletter as each
+  is published. The site's newsletter page calls this "the delivery
+  series."
+- *Trader is the running example where a real project helps* (ADRs,
+  versioning, review), drawing on the Trader ADR backlog (rustyeddy.com
+  issue #197). Keep a small, invented customer example for planning
+  topics, where Trader has no customer.
+
+* Lessons
+
+** TODO 1. Intro: the delivery loop
+What this course is about, the two loops everything else hangs on, and
+how to use the course. Merges the earlier three intro lessons into one.
 Module page: [[file:content/course/intro/_index.org][Intro module]].
-*** TODO What software engineering is really about
-[[file:content/course/intro/software-engineering/index.org][Lesson source]]
-*** TODO The delivery loop: idea -> production -> feedback
-**** Outcome
-Explain the recurring activities of a software project and how
-individual developer tasks fit within them.
-**** Topics
+Lesson source (draft): [[file:content/course/intro/software-engineering/index.org][software engineering]].
+*** Outcome
+Explain the recurring activities of a software project, how individual
+developer tasks fit within them, and how to use the course as a
+checklist rather than a rigid process.
+*** Topics
+- What software engineering is really about: the first principles of
+  building production-quality software with a human and/or AI team.
 - Planning: what problem are we solving?
 - Design: how should we solve it?
 - Setup: how will the team work? Bootstrap initially and evolve as needed.
@@ -69,99 +97,149 @@ individual developer tasks fit within them.
   Requirements, design, testing, security and documentation evolve.
 - Humans and AI agents can participate throughout both loops, with
   appropriate authority and verification.
-**** Example
+- Using the course: starting a new project or assessing an existing
+  one; tailoring the process to risk, team size and project maturity;
+  picking a project to work through.
+*** Example
 Trace a small customer request through delivery, then show how
 production feedback changes the next iteration. Zoom into one task
 and its review/revision cycle.
-**** Takeaway
+*** Existing articles to link
+- Software is Hard (=/software/software-is-hard/=)
+- The =/software/= hub's delivery-loop diagram
+*** Candidate asset
+One-page project baseline worksheet: problem, intended customer or
+user, desired outcome, current state, team composition, one next
+action. For a new project, mark unknowns rather than inventing
+requirements. Possibly the lifecycle diagram as a printable page.
+*** Takeaway
 Development is a continuous process of learning, building, verifying,
-delivering and improving.
-*** TODO How to use this course as a checklist
-**** Outcome
-Use the course as a practical project blueprint rather than a rigid
-process prescription.
-**** Topics
-- Starting a new project or assessing an existing one.
-- Tailoring the process to risk, team size and project maturity.
-- Applying the same principles to human, AI and hybrid teams.
-- Selecting a project to work through during the course.
-- Building reusable assets incrementally as lessons are developed.
-- Using the engineering checklist to identify gaps and next actions.
-**** Exercise and proposed student asset
-Create a short project baseline: problem, intended customer or user,
-desired outcome, current state, team composition, and one next action.
-For a new project, mark unknowns rather than inventing requirements.
-Keep this lightweight; the Planning module develops these ideas.
-A reusable one-page baseline worksheet is a candidate asset, not a
-commitment to a particular format.
-**** Takeaway
-The process serves the project, not the other way around.
-*** Module development notes
-- Keep the introduction short; defer detailed practices to later modules.
-- Use a consistent small example across the lessons where practical.
-  Select it during lesson drafting; no technology stack is mandated.
-- Consider a reusable lifecycle diagram and project baseline worksheet.
-- Coordinate the engineering checklist with the independent giveaway
-  task ([[https://github.com/rustyeddy/software/issues/2][issue #2]]); do not make the intro dependent on its publication.
-- Review this outline before drafting lessons using the
-  [[file:lesson-process.org][lesson development process]].
-** TODO Planning
-What to build.
-*** TODO The main idea: problem, customer, success criteria
-*** TODO Building out use cases
-*** TODO Scoping the first release
-** TODO Design
-How it will be built.
-*** TODO Non-functional requirements
-*** TODO Security requirements and threat modeling
-*** TODO Architecture and design
-*** TODO Recording decisions
-*** TODO Use cases to tasks
-** TODO Setup
-How the team will work.
-*** TODO Managing the team: humans and AI agents
-Cover roles and responsibilities, decision authority, shared project
-context, agent instructions and permissions, delegation, concurrent
-work, escalation and human oversight. Revisit these practices in
-later lessons as appropriate.
-*** TODO Setting up the VCS and branching strategy
-*** TODO Security baseline: secrets, access, dependency policy
-*** TODO CI pipeline from day one
-*** TODO Test strategy: what gets tested at which level
-*** TODO Definition of done and review standards
-*** TODO Prioritising and managing the kanban process
-** TODO Developing
+delivering and improving. The process serves the project, not the
+other way around.
+*** Notes
+- Keep it short; defer detailed practices to later lessons.
+- Coordinate the engineering checklist with the giveaway task
+  ([[https://github.com/rustyeddy/software/issues/2][issue #2]]); do not make the intro depend on its publication.
+
+** TODO 2. Planning: what to build
+*** Topics
+- The main idea: problem, customer, success criteria
+- Building out use cases
+- Scoping the first release, and why a working demo is not a release
+*** Existing articles to link
+- Use Cases (=/software/use-cases/=)
+- Proof of Concept vs. Production (=/software/proof-of-concept-vs-production/=)
+*** Candidate asset
+Project brief and first-release scope template.
+
+** TODO 3. Design: how it will be built
+*** Topics
+- Non-functional requirements
+- Security requirements and threat modeling
+- Architecture and design
+- Recording decisions (ADRs, with Trader's ADR history as the example)
+- Use cases to tasks
+*** Existing articles to link
+- From Use Cases to Task Cards an AI Agent Can Execute
+  (=/software/use-cases-to-tasks/=)
+- Trader ADR articles as they are written (rustyeddy.com #197)
+*** Candidate asset
+ADR template and a non-functional requirements checklist.
+
+** TODO 4. Setup: how the team will work
+*** Topics
+- Managing the team, humans and AI agents: roles and responsibilities,
+  decision authority, shared project context, agent instructions and
+  permissions, delegation, concurrent work, escalation and human
+  oversight. Revisit in later lessons as appropriate.
+- Version control and branching strategy
+- Security baseline: secrets, access, dependency policy
+- CI pipeline from day one
+- Test strategy: what gets tested at which level
+- Definition of done and review standards
+- Prioritizing and managing the kanban process
+*** Existing articles to link
+- AGENTS.md and CLAUDE.md for Teams (=/software/writing-agent-instructions/=)
+- Version Control Practices for Teams Working with AI Agents
+  (=/software/version-control-systems/=)
+- Organizing Tasks with Kanban When AI Agents Do Some of the Work
+  (=/software/kanban/=)
+*** Candidate asset
+Starter AGENTS.md and a definition-of-done checklist.
+
+** TODO 5. Developing: the task loop
 The steps each developer, human or AI, goes through on every task.
-*** TODO Picking up a task
-*** TODO Defining tests
-*** TODO Creating a branch
-*** TODO Building tests
-*** TODO The loop: edit -> build -> test -> debug -> edit
-*** TODO Recording trade-offs and technical debt
-*** TODO Peer review -> pull/merge requests
-*** TODO Merging and CI quality gates
-** TODO Delivering
-*** TODO Automated system and acceptance tests
-*** TODO Documentation: user, operator, developer
-*** TODO Versioning and release notes
-*** TODO Deploying: environments, rollout, rollback
-** TODO Production
-*** TODO Monitoring and observability
-*** TODO Incidents and on-call
-*** TODO Patching and vulnerability response
-** TODO Feedback
-Closing the loop.
-*** TODO Collecting bugs, feature requests, and usage data
-*** TODO Triage and back into the backlog
-*** TODO Prioritizing technical debt
-*** TODO Retrospectives and measuring the team
-** TODO Conclusion
-*** TODO The full checklist
+*** Topics
+- Picking up a task
+- Defining and building tests
+- Creating a branch
+- The loop: edit -> build -> test -> debug -> edit
+- Recording trade-offs and technical debt
+- Peer review and pull/merge requests
+- Merging and CI quality gates
+*** Existing articles to link
+- Test-Driven Development When AI Agents Write the Code
+  (=/software/test-driven-software-development/=)
+- Peer Review When AI Agents Write Some of the Code (=/software/peer-review/=)
+- Pull Request Merge Best Practices for Human and AI Teams
+  (=/software/pull-request-merge-best-practices/=)
+*** Candidate asset
+Pull request and review checklist.
 
-* Email Sequence
+** TODO 6. Delivering: getting it to customers
+*** Topics
+- Automated system and acceptance tests
+- Documentation: user, operator, developer
+- Versioning and release notes
+- Deploying: environments, rollout, rollback
+*** Existing articles to link
+- Software Release Process: A Checklist for Small Teams
+  (=/software/release-process/=)
+*** Candidate asset
+Release checklist.
 
-* Landing Page
+** TODO 7. Production: keeping it working
+*** Topics
+- Monitoring and observability
+- Incidents and on-call
+- Patching and vulnerability response
+*** Existing articles to link
+None yet. This lesson is all new writing, and it is where routing
+(Cisco CRS) and avionics test experience set the course apart: most AI
+coding material stops at the merge.
+*** Candidate asset
+Incident runbook template.
 
-* Promotion
-** TODO Free software engineering checklist
-Tracked separately in [[https://github.com/rustyeddy/software/issues/2][issue #2]].
+** TODO 8. Feedback: closing the loop
+*** Topics
+- Collecting bugs, feature requests, and usage data
+- Triage and back into the backlog
+- Prioritizing technical debt
+- Retrospectives and measuring the team
+*** Existing articles to link
+None yet.
+*** Candidate asset
+Retrospective template.
+
+** TODO 9. Conclusion: the full checklist
+*** Topics
+- The whole loop as one engineering checklist, module by module
+- Where to start on an existing project
+*** Candidate asset
+The full engineering checklist, also offered on its own as the
+newsletter giveaway ([[https://github.com/rustyeddy/software/issues/2][issue #2]]).
+
+* Distribution
+
+- Each lesson goes to the rustyeddy.com newsletter (Buttondown) when it
+  is published: two or three sentences on why it matters to a lead,
+  and the link.
+- The engineering checklist (issue #2) is the giveaway that gives
+  people a reason to subscribe.
+- Open decision: where the lessons are published. Recommended:
+  rustyeddy.com (e.g. =/course/=), so the lessons, the =/software/=
+  articles and the signup form share one domain, one search presence
+  and one email list. This repo's Hugo site is not deployed.
+- Signals that would justify an expanded or paid version later: steady
+  signups from lesson pages, asset downloads, and replies asking for
+  more depth.

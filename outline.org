@@ -63,6 +63,11 @@ and still be worth a lead's evening.
 - *Released one lesson at a time* and sent to the newsletter as each
   is published. The site's newsletter page calls this "the delivery
   series."
+- *Iterative, like the software it teaches.* Ship a complete v1 of
+  all nine lessons first, then revisit and deepen any lesson as the
+  course learns. Finishing lesson 9 doesn't close lesson 2. Keep each
+  lesson's URL stable when it is revised. Subscribers receive a lesson
+  once, so mention substantial revisions in the next newsletter.
 - *Trader is the running example where a real project helps* (ADRs,
   versioning, review), drawing on the Trader ADR backlog (rustyeddy.com
   issue #197). Keep a small, invented customer example for planning
@@ -236,10 +241,14 @@ newsletter giveaway ([[https://github.com/rustyeddy/software/issues/2][issue #2]
   and the link.
 - The engineering checklist (issue #2) is the giveaway that gives
   people a reason to subscribe.
-- Open decision: where the lessons are published. Recommended:
-  rustyeddy.com (e.g. =/course/=), so the lessons, the =/software/=
-  articles and the signup form share one domain, one search presence
-  and one email list. This repo's Hugo site is not deployed.
+- *Published on rustyeddy.com* (decided 2026-12-02), under =/course/=,
+  as part of the site's single SEO and content effort: lessons,
+  =/software/= articles and the signup form share one domain, one
+  search presence and one email list. Lessons follow rustyeddy.com's
+  POSITIONING.md, editorial rules and content process like any other
+  page. This repo stays the planning and drafting space (outline,
+  lesson process, drafts); finished lessons move to rustyeddy.com.
+  This repo's Hugo site is not deployed.
 - Signals that would justify an expanded or paid version later: steady
   signups from lesson pages, asset downloads, and replies asking for
   more depth.

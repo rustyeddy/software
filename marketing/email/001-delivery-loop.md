@@ -1,8 +1,8 @@
 ---
 subject: "Lesson 1: the loop most diagrams leave out"
-status: draft
-sent_date: ""
-archive_url: ""
+status: sent
+sent_date: "2026-12-05"
+archive_url: "https://buttondown.com/rustyeddy/archive/lesson-1-the-loop-most-diagrams-leave-out/"
 ---
 
 Most teams know the DevOps loop: plan, code, build, test, release, operate, and around again. It's a fair picture of a project. What it leaves out is the smaller loop inside "code," where every task goes around implement, test, review and revise. That inner loop is where AI agents now do most of their work, and it's where a team decides what it actually ships.

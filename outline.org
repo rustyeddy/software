@@ -69,10 +69,14 @@ and still be worth a lead's evening.
   course learns. Finishing lesson 9 doesn't close lesson 2. Keep each
   lesson's URL stable when it is revised. Subscribers receive a lesson
   once, so mention substantial revisions in the next newsletter.
-- *Trader is the running example where a real project helps* (ADRs,
-  versioning, review), drawing on the Trader ADR backlog (rustyeddy.com
-  issue #197). Keep a small, invented customer example for planning
-  topics, where Trader has no customer.
+- *Trader is the running example* (decided 2026-12-05) across the
+  lessons, planning included: its October 2026 independent review,
+  restart from a small executable design, milestone scoping and written
+  deferrals are real planning material. Trader's only customer is its
+  author, so lessons say so and note how things change with paying
+  customers. Pin every Trader claim to a commit and add each lesson to
+  rustyeddy.com issue #205's re-check list, because Trader is
+  mid-port. Draw on the Trader ADR backlog (rustyeddy.com #197).
 
 * Lessons
 

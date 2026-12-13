@@ -1,6 +1,68 @@
-#+title: Software Course Outline
+#+title: Software Series Outline
 
-* Overview
+
+* Lessons
+
+** TODO 1. Intro: the loop
+
+** TODO 2. Planning
+*** The big idea - What do we need to build
+*** User stories 
+*** User stories to tasks
+*** MVP - Drawing a line in the sand
+
+** TODO 3. Preflight Prep
+*** Tasks on Kanban (issues)
+**** Prioritizing the backlog list
+
+*** Version Control System
+https://githubflow.github.io/
+*** Test rig preparation
+*** Documentation
+**** Architectural Document Records (ADR)
+
+** TODO 4. Development (Agile)
+*** Selecting the task
+**** Success Criteria and Test plans
+*** Git branching 
+
+
+*** Test Driven Design
+**** Write the tests to drive the development
+*** Code, Test, Debug, Code
+
+** TODO 5. Committing and Review
+*** Commit to the repo
+*** Code gets reviewed
+**** Back to the CTDC loop
+**** Review has to answer "Is this change ready to merge"
+
+*** Code is approved and merge begins
+**** CICD build
+**** Tests + Coverage
+***** Static Analysis
+**** Package and Deploy
+
+
+** TODO 6. Deliver
+*** Package and documentation is delivered to user
+**** Or possibly just deployed on line
+*** User engages with new software
+**** installs and runs
+**** or log in and use (SaaS)
+*** Deliver must answer
+Did the right thing get to the user
+
+** TODO 7. Feedback
+*** Provide user with feedback look
+**** Feature requests -> Roadmap
+**** Bugfixes -> bug tracking
+*** Collecting evidence
+**** Logs
+*** Recreating problems
+*** Back to the drawing board
+
+* Old Overview
 
 This is the living outline of a free, short course on delivering
 software. We will refine it as lessons are developed and reviewed. It

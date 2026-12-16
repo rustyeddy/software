@@ -1,6 +1,8 @@
-#+TITLE: Software Engineering Course
+#+TITLE: Software Engineering with AI Agents
 #+WEIGHT: 10
 #+DRAFT: true
 
-A practical blueprint for leading software projects from idea through
-production and feedback. The course is under development.
+Bring a project. As you take it from the first requirements interview
+through production and feedback, build a team of people and AI agents
+that can do the work again. Learn what to delegate, what to check and
+which decisions you need to make yourself.

@@ -1,66 +1,80 @@
-#+title: Software Series Outline
+#+title: Software Engineering with AI Agents
 
+* Build an engineering team throughout the course
+
+This free course is for leads, managers and technical founders responsible
+for getting software into people's hands and keeping it working. Readers
+bring a project. As they work through the software development life cycle
+(SDLC), they build a team of people and agents that can do the work again.
+
+Take a forward deployed engineer's (FDE) approach. Learn how the user does
+the job today, work within the systems they have, and stay involved long
+enough to see whether the software helped. Teach the engineering principle
+first. Then show how to delegate the work and check the result.
+
+Use real work from Trader, Strategies, OttO or another real project. The
+project can change between lessons. The team the reader builds carries over.
+A role describes a responsibility. One person or agent can fill several
+roles. Add a separate agent when the work calls for different access,
+context or independent judgment.
 
 * Lessons
 
-** TODO 1. Intro: the loop
+Keep this map short. Expand only the article we're working on, in its own
+brief. See the [[file:lesson-process.org][lesson development process]] for the AI concepts, supplementary
+notes and downloadable agents and skills.
 
-** TODO 2. Planning
-*** The big idea - What do we need to build
-*** User stories 
-*** User stories to tasks
-*** MVP - Drawing a line in the sand
+** DONE 1. Intro: the loop
+Map who owns each decision in the delivery loop and the developer task
+loop. See [[https://rustyeddy.com/software/delivery-loop/][The Delivery Loop]].
+- Delivery through production and feedback; development through review and revision.
+- Human lead, delegated work and independent acceptance.
+
+*** TODO Refresh the published introduction before Lesson 2
+Keep the two loops and Trader. Introduce the course by its new name and
+ask readers to map who does the work, who checks it and who decides.
+Replace the old lesson numbers and final checklist promise with the
+seven-lesson map. Preview the requirements analyst's first assignment.
+
+** TODO 2. Planning: What should we build first?
+Build a repeatable way to gather requirements and agree on a first release.
+- The big idea, the user, the problem and evidence of success.
+- User stories to tasks; draw the MVP line and write down what waits.
+- Give the requirements analyst a reusable interview skill. The agent asks
+  about gaps instead of guessing. A person approves the scope.
 
 ** TODO 3. Preflight Prep
-*** Tasks on Kanban (issues)
-**** Prioritizing the backlog list
-
-*** Version Control System
-https://githubflow.github.io/
-*** Test rig preparation
-*** Documentation
-**** Architectural Document Records (ADR)
+Prepare the team to pick up a task and verify it in a shared environment.
+- Prioritized Kanban issues, [[https://githubflow.github.io/][version control]], test rig and documentation.
+- Design decisions and architecture decision records (ADRs).
+- Give each role the project context, tools and access it needs.
 
 ** TODO 4. Development (Agile)
-*** Selecting the task
-**** Success Criteria and Test plans
-*** Git branching 
-
-
-*** Test Driven Design
-**** Write the tests to drive the development
-*** Code, Test, Debug, Code
+Delegate one task with a clear test for success.
+- Task selection, acceptance criteria, test plan, branch and test-driven development.
+- Coordinate the developer and tester through the code, test, debug, code loop.
 
 ** TODO 5. Committing and Review
-*** Commit to the repo
-*** Code gets reviewed
-**** Back to the CTDC loop
-**** Review has to answer "Is this change ready to merge"
-
-*** Code is approved and merge begins
-**** CICD build
-**** Tests + Coverage
-***** Static Analysis
-**** Package and Deploy
-
+Decide whether a change is ready to merge.
+- Commit, independent review, revisions and approval.
+- Have the reviewer check the change against the task and CI evidence:
+  build, tests, coverage and static analysis. Hand the approved build to release.
 
 ** TODO 6. Deliver
-*** Package and documentation is delivered to user
-**** Or possibly just deployed on line
-*** User engages with new software
-**** installs and runs
-**** or log in and use (SaaS)
-*** Deliver must answer
-Did the right thing get to the user
+Verify that the right software reached the user and keeps working.
+- Package, document and install, or deploy online. Check the user's workflow.
+- Assign responsibility for monitoring, incident response and rollback.
 
 ** TODO 7. Feedback
-*** Provide user with feedback look
-**** Feature requests -> Roadmap
-**** Bugfixes -> bug tracking
-*** Collecting evidence
-**** Logs
-*** Recreating problems
-*** Back to the drawing board
+Use production evidence to change the next plan and improve how the team works.
+- Triage user reports, collect logs, reproduce bugs and route feature requests.
+- Feed findings back into planning. Check whether a change to a skill,
+  handoff or review would have caught the problem sooner.
+
+* Reference only: previous course plan
+Everything below is historical, including the nine-lesson numbering,
+example choices and distribution notes. Use the seven lessons above for
+current work.
 
 * Old Overview
 

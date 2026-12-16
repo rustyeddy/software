@@ -6,6 +6,56 @@ guides the work; update it when we learn something that improves the
 course. Keep the material focused on enduring software engineering
 principles, with human and AI teams integrated throughout.
 
+* Build the team one capability at a time
+Only expand the lesson now in development. Start with a decision someone
+had to make on Trader, Strategies, OttO or another real project. Record
+what happened and how we know (issue, commit, run or firsthand account).
+If we're our own customer, say so. Don't invent interviews or present an
+agent's suggestion as a customer requirement. Keep private material out
+of public examples and downloads.
+
+Ask what the reader's team can already do, what it needs to learn and
+who will use the result next. Reuse an existing role or skill when it
+fits. Keep the engineering decision understandable without a particular
+vendor's tools. Show a working implementation when we teach the practice.
+
+For Lesson 2, the team should be able to gather requirements again when
+the next request arrives. Try the analyst's interview skill on a second
+real request. Does it surface missing information, distinguish evidence
+from assumptions and bring unresolved choices back to the scope owner?
+
+* Concepts to introduce as the need arises
+These are teaching opportunities, not a fixed sequence or a checklist
+for every lesson. Introduce the problem before naming the concept.
+
+| Concept       | Question that makes it useful                                         | Natural opening          |
+|---------------+-----------------------------------------------------------------------+--------------------------|
+| Roles         | Who is responsible for this decision?                                 | Intro                    |
+| Agents        | Which work can we delegate, and when must the agent ask for help?      | Intro or planning        |
+| Skills        | Which procedure will we need again on the next request?               | Planning                 |
+| Tools         | What can the agent use to read evidence or perform an action?         | Planning or preflight    |
+| MCP servers   | How can an agent access an existing system via Model Context Protocol? | Preflight or integration |
+| Context       | Which facts and decisions must travel with this task?                  | Planning or preflight    |
+| Permissions   | What may this agent read, change or approve?                          | Before granting access   |
+| Orchestration | Who delegates, waits, retries or hands work back when it fails?        | Development              |
+| Verification  | What independent evidence shows the work meets the requirement?       | Development and review   |
+| Guardrails    | Which limits must the system enforce even if instructions fail?       | Throughout               |
+| Memory        | What should survive between tasks, and how do we correct it?           | Handoffs or feedback     |
+| Evaluation    | Did changing the agent or skill improve results on comparable tasks?  | Feedback                 |
+
+* Downloads and supplementary material
+Develop reusable agent definitions, skills and related workflows in the
+=agency= repository. Keep course planning here. Link to a tested version
+readers can download, with setup instructions, required access, a safe
+example and a way to recognize a correct result. Try it outside the
+author's setup before promising a download. Check that it pauses where
+human approval is required.
+
+Use supplementary articles or engineering notes for tool setup, MCP
+server implementations, longer walkthroughs and lessons from failed
+experiments. Add them as the work warrants. Readers should be able to
+apply the core lesson without following every link.
+
 * Workflow
 1. Select a lesson from the outline and create or reuse a GitHub issue.
 2. Agree on the audience need, learning outcome, scope and practical

@@ -1,0 +1,80 @@
+#+title: Lesson 2 brief: Planning, what should we build first?
+
+* Target phrases
+- *Primary: requirements gathering with AI.* Medium volume
+  (estimate), low to medium competition. Today's results are a
+  ClickUp tool listicle, arXiv papers on multi-agent requirements
+  elicitation, an IBM tutorial and consultancy PDFs. Nobody ranking
+  shows a lead running the interview with an agent on a real project
+  and keeping the scope decision. That's this lesson.
+- *Secondary: how to define MVP scope.* Medium to high volume
+  (estimate), medium competition (Toptal, agency blogs such as
+  Upsilon and Baytech, Indie Hackers). Agency posts sell builds; a
+  lead's scope template with a written "what waits" list is a
+  different angle. Use it for the MVP line section and the downloadable
+  template.
+- Related phrases to work into headings if they fit: "AI requirements
+  analysis" (Thoughtworks has a case study), "requirements elicitation
+  with AI".
+- Avoid: "use cases" (existing article), "ai software development life
+  cycle" (PR #251).
+
+Title idea: "Planning: Requirements Gathering with AI and the First
+Release Scope". It keeps the process wording and carries both phrases.
+
+* Learning outcome
+The reader can run a requirements interview with an agent, separate
+evidence from assumptions, and get a person to approve a first-release
+scope with a written list of what waits.
+
+* Outline
+1. *Why planning still decides the outcome.* Code is cheap now; a
+   wrong first release is still expensive. Proof of concept versus
+   production in one paragraph.
+2. *The big idea in four lines.* The user, the problem, what they do
+   today, and evidence of success. Show Trader's version honestly: we
+   are our own customer, and say so.
+3. *The requirements analyst role.* What it owns (asking, recording,
+   flagging gaps) and what it doesn't (deciding scope). One person or
+   agent can fill it.
+4. *A reusable interview skill.* The agent asks about gaps instead of
+   guessing. It marks each fact as stated, observed or assumed, and
+   returns open choices to the scope owner. Show the skill file.
+   This is the first downloadable agent skill in the course.
+5. *User stories to tasks.* Stories, acceptance checks per story, then
+   tasks. Link to Use Cases and From Use Cases to Task Cards instead of
+   repeating them.
+6. *Draw the MVP line.* What ships first, what waits, and why. The
+   "what waits" list is a deliverable, not an afterthought.
+7. *A person approves the scope.* The decision stays with the lead or
+   customer. The agent prepares, the person signs off.
+8. *Try it on a second request.* Run the same skill on the next real
+   request and check it surfaces missing information (from the lesson
+   process doc).
+9. *Common pitfalls.* The agent invents requirements; interviews
+   become surveys; the MVP line moves without a record; an agent's
+   suggestion gets treated as a customer requirement.
+
+* Where AI fits
+- Interviewer and note taker, with the evidence or assumption tag.
+- Drafting stories and acceptance checks for review.
+- Not: approving scope, or filling gaps with plausible guesses.
+
+* Example
+- agency =workflows/sdlc= *plan* workflow: the Planner role turns an
+  issue into scope, acceptance checks, risks and steps, read-only, with
+  issue text treated as evidence rather than instructions. A good
+  bridge from planning a release to planning a task.
+- A real Trader or Strategies request, such as the data request
+  change from December, traced from ask to approved scope. Confirm the
+  record (issue or commit) before using it.
+
+* Asset
+Project brief and first-release scope template with a "what waits"
+section, plus the interview skill file from the agency repo once it's
+tested outside the author's setup.
+
+* Links
+- /software/use-cases/, /software/use-cases-to-tasks/,
+  /software/proof-of-concept-vs-production/
+- AI SDLC companion article (PR #251).

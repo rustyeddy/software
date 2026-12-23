@@ -1,0 +1,54 @@
+#+title: Lesson 1 brief: Intro, the loop (refresh)
+
+Status: published at /software/delivery-loop/. This brief covers the
+refresh the outline asks for before Lesson 2 ships.
+
+* Target phrases
+- *Primary: software delivery loop.* Low volume (estimate), low
+  competition. The page already uses the phrase in its title and H2s,
+  so the refresh only has to keep it in the title, first paragraph and
+  meta description. Results today are DevOps lifecycle explainers
+  (IBM, ManageEngine, devops.com on inner and outer loops); none of
+  them covers who decides what when agents do the inner loop.
+- *Secondary: AI-native engineering team.* Emerging phrase, low to
+  medium volume (estimate). OpenAI's Codex guide "Building an AI-Native
+  Engineering Team" and Anthropic's "AI-Native SDLC playbook" rank for
+  the cluster. It matches the course promise (build a team of people and
+  agents), so use it in the course introduction section and the meta
+  description rather than the title.
+- Avoid: "devops infinity loop" (definition query, wrong reader) and
+  "ai software development life cycle" (PR #251 owns it).
+
+Title idea: "The Software Delivery Loop: Building an AI-Native
+Engineering Team, Lesson 1". Keep the URL.
+
+* Outline of the refresh
+1. *Opening.* Introduce the course by its current name, Software
+   Engineering with AI Agents. The live breadcrumb still says "Software
+   Delivery for Small Teams: Using AI with Guardrails"; change both.
+2. *The two loops (keep).* Delivery loop and developer task loop, the
+   infinity loop with its left side opened up. Keep Trader as the
+   running example.
+3. *New: who does the work, who checks it, who decides.* Short
+   exercise: for each step in both loops, name the doer, the checker
+   and the decider. Seed the table with the roles from the agency
+   orchestrator (Planner, Developer, Validator, Reviewer, Documentor,
+   Merger) and point out that the decider column is a person.
+4. *Where AI fits.* Agents are fast in the task loop; that raises the
+   value of the two human decisions (what enters the loop, whether the
+   output is accepted). Keep the agent-written article that passed
+   every check and was still wrong.
+5. *How to use this course.* Replace the old lesson numbers and the
+   final checklist promise with the seven-lesson map: Planning,
+   Preflight Prep, Development, Committing and Review, Deliver,
+   Feedback.
+6. *Next: Lesson 2.* Preview the requirements analyst's first
+   assignment: interview, gaps, a scope a person approves.
+
+* Links to keep or add
+- The AI SDLC companion article (PR #251) once it's live.
+- Software is Hard; Proof of Concept vs. Production.
+
+* Open questions
+- Whether the baseline worksheet should gain the doer, checker,
+  decider columns or stay as it is.

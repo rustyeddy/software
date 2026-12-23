@@ -1,0 +1,57 @@
+#+title: Lesson briefs
+
+One brief per lesson in the seven-lesson plan at the top of
+[[file:../outline.org][outline.org]]. Each brief holds a working outline (sections, key
+points, where AI fits, an example) and one or two search phrases to
+target. The outline map stays short; the detail lives here until a
+lesson moves into its lesson source and then to rustyeddy.com.
+
+Lesson titles in outline.org are unchanged. Title ideas that carry a
+target phrase are suggestions inside each brief.
+
+* Target phrases
+
+| Lesson                     | Primary phrase                            | Secondary phrase                          |
+|----------------------------+-------------------------------------------+-------------------------------------------|
+| 1. Intro: the loop         | software delivery loop                    | AI-native engineering team                |
+| 2. Planning                | requirements gathering with AI            | how to define MVP scope                   |
+| 3. Preflight Prep          | AI-ready codebase                         | architecture decision records for AI agents |
+| 4. Development             | delegate coding tasks to AI agents        | agentic coding workflow                   |
+| 5. Committing and Review   | AI code review checklist                  | how to review AI-generated code           |
+| 6. Deliver                 | deploying AI-generated code to production | AI-generated code in production           |
+| 7. Feedback                | AI bug triage                             | coding agent retrospectives               |
+
+* How the phrases were picked
+
+- *Intent first.* Each phrase is something a lead or CTO types when
+  they're about to do the work the lesson teaches, not a beginner
+  definition query.
+- *No overlap with pages that already exist.* rustyeddy.com already
+  has articles on AGENTS.md, version control, Kanban, TDD, peer review,
+  PR merges, the release process, use cases and use cases to tasks. A
+  lesson links to those and targets a different phrase, so two pages
+  don't compete for the same query.
+- *Reserved phrases.* "ai software development life cycle" and "ai for
+  software development" belong to the companion article in
+  rustyeddy.com PR #251. No lesson targets them; every lesson links to
+  that article.
+- *Who ranks now.* Checked with web searches on 2026-12-23. Where the
+  top results are dev.to, Medium, vendor blogs and academic papers,
+  a practitioner lesson has a real chance. Where GitHub Docs, Martin
+  Fowler or Real Python hold the top spots, the phrase is secondary.
+
+* Volume and competition are estimates
+
+No keyword tool with volume data was reachable from here: Google's
+autocomplete endpoint is blocked, and Ahrefs' free tool stopped at a
+human check. The tiers in each brief (low, medium, high) are judgments
+from the result pages, not measured numbers. Run the 14 phrases above
+through Keysearch before a lesson title is final, and swap the primary
+and secondary where the numbers say so.
+
+* Running examples
+
+Examples come from Trader, Strategies, OttO and the =agency= repository
+(the orchestrator). Each brief names the specific file or workflow. Per
+the lesson process, record how we know (issue, commit, run) when a
+brief turns into a draft.

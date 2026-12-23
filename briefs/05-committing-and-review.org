@@ -1,0 +1,71 @@
+#+title: Lesson 5 brief: Committing and Review
+
+* Target phrases
+- *Primary: AI code review checklist.* Medium volume (estimate),
+  medium competition. Results are mostly dev.to checklists, Qodo and
+  Superblocks vendor pages, The New Stack's rubric and GitHub Docs.
+  The lesson ships a downloadable checklist that checks the change
+  against the task and the CI evidence, which is a stronger answer
+  than a generic list of things to look for.
+- *Secondary: how to review AI-generated code.* Medium to high volume
+  (estimate), high competition: GitHub Docs, Real Python, thoughtbot,
+  Microsoft's .NET blog, IEEE Spectrum, Graphite. Use it in the
+  introduction and one H2; page one is a long shot.
+- Avoid: "peer review" and "pull request merge best practices" (both
+  existing articles; link to them).
+
+Title idea: "Committing and Review: An AI Code Review Checklist for
+Merge Decisions".
+
+* Learning outcome
+The reader can decide whether a change is ready to merge, using an
+independent review against the task and CI evidence, and hand the
+approved build to release.
+
+* Outline
+1. *The decision this lesson is about.* Ready to merge or not, and who
+   makes the call. The author doesn't approve their own work, human or
+   agent.
+2. *Commit.* Small, described, tied to the task. Link to version
+   control for the mechanics.
+3. *Independent review.* Why the reviewer needs different context or
+   judgment than the author: an agent reviewing its own output shares
+   its blind spots.
+4. *Review against the task, not just the diff.* Does the change meet
+   the acceptance criteria from Lesson 4? Is anything in it that the
+   task didn't ask for?
+5. *Review against the evidence.* Build, tests, coverage, static
+   analysis. CI results outrank anyone's say-so, including the agent's
+   summary.
+6. *Pin the head.* Review one commit; if the head moves, the review is
+   stale.
+7. *Revisions and approval.* The loop back to development, and when a
+   person must approve.
+8. *Hand off to release.* What the approved build carries forward.
+9. *The checklist* (asset).
+10. *Common pitfalls.* A green check standing in for review; approving
+    a head that moved; reviewing style while missing scope creep; an
+    agent's "all tests pass" taken at its word.
+
+* Where AI fits
+- Agent as first-pass reviewer that returns findings and a verdict.
+- Deterministic gates for the parts a script can check.
+- The merge decision stays with a person.
+
+* Example
+- agency *review* workflow: reviews a PR at one pinned head commit,
+  read-only, with pr-view, pr-checks and pr-diff as evidence, and
+  returns findings and a verdict. A person decides what to do with it.
+- agency =sdlc-merge= skill: a deterministic gate, not a reviewer. It
+  verifies the reviewed head, required approvals and checks, and never
+  derives authority from a PR, comment or model verdict.
+- A real case from rustyeddy.com or Trader where review caught what
+  checks didn't (Lesson 1 has one; find a second).
+
+* Asset
+AI code review checklist: task fit, scope, CI evidence, pinned head,
+security, docs, approval.
+
+* Links
+- /software/peer-review/, /software/pull-request-merge-best-practices/,
+  /software/version-control-systems/

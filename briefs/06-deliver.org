@@ -1,0 +1,69 @@
+#+title: Lesson 6 brief: Deliver
+
+* Target phrases
+- *Primary: deploying AI-generated code to production* (also "deploy
+  AI-generated code safely"). Low to medium volume and rising
+  (estimate), medium competition. Results are LaunchDarkly docs and
+  blog, Northflank, a TechRadar vibe-coding guide, Adobe's developer
+  blog, dev.to checklists and an arXiv paper. Most stop at the deploy
+  step; this lesson goes on to checking the user's workflow and owning
+  monitoring and rollback, which is where the Cisco CRS and avionics
+  background sets the course apart.
+- *Secondary: AI-generated code in production.* Same cluster, broader
+  wording (estimate: medium volume). Use it in the opening and the
+  monitoring section.
+- Avoid: "software release process" (existing article, which also has
+  a release gates section for AI-written code; link to it).
+
+Title idea: "Deliver: Deploying AI-Generated Code to Production and
+Keeping It Working".
+
+* Learning outcome
+The reader can verify that the right software reached the user and
+works in their workflow, and has named owners for monitoring, incident
+response and rollback.
+
+* Outline
+1. *Delivered is not merged.* Most AI coding material stops at the
+   merge. The cost and risk are after it.
+2. *Package, document, install or deploy.* Versioning and release notes
+   in a paragraph; link to the release process checklist.
+3. *Check the user's workflow.* Not "the service is up" but "the user
+   can do the job". The forward deployed engineer stance from the
+   course intro: watch it in use.
+4. *Documentation for three readers.* User, operator, developer. What
+   an agent can draft and what a person must check.
+5. *Monitoring.* What to watch, who gets told, and what "normal" looks
+   like before something breaks.
+6. *Incident response and rollback.* Named owners, a rollback that has
+   been tried, and the decision to roll back staying with a person.
+7. *What changes with agents.* More changes, shipped faster, by authors
+   who weren't in the room: smaller releases, feature flags, and
+   provenance (which change came from which task).
+8. *Common pitfalls.* No rollback plan; monitoring nobody reads; agent
+   access to production; release notes that describe the diff instead
+   of the change for the user.
+
+* Where AI fits
+- Drafting release notes and docs from the merged tasks.
+- Watching logs and dashboards and raising anomalies.
+- Concept introduced here: guardrails, limits the system enforces even
+  when instructions fail (no deploy rights for agents by default).
+
+* Example
+- agency =sdlc-publish= skill: previews before any write, commits only
+  the reviewed and tested diff, pushes only the verified topic branch,
+  opens a draft PR, and never approves or merges. A model for "the
+  agent prepares, a gate checks, a person releases".
+- Trader or OttO: a real install or deploy and how it was checked in
+  use. OttO (edge gateway on devices) gives a non-web delivery story.
+- Trader agents can't place orders: a guardrail example already in
+  Lesson 1.
+
+* Asset
+Release and rollback checklist with owners for monitoring and incident
+response.
+
+* Links
+- /software/release-process/ (including its AI release gates section)
+- /software/proof-of-concept-vs-production/

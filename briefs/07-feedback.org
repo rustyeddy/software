@@ -1,0 +1,67 @@
+#+title: Lesson 7 brief: Feedback
+
+* Target phrases
+- *Primary: AI bug triage.* Medium volume (estimate), medium
+  competition. Results are Augment Code's guide, ClickUp, Salesforce
+  Engineering's case study, an AWS blog on Miro, Jam and CloudBees.
+  Mostly vendor content about routing tickets faster. The lesson's
+  angle is triage as part of the loop: reproduce, route, and feed the
+  finding back into planning.
+- *Secondary: coding agent retrospectives.* Low volume (estimate), low
+  competition. DZone has one article; Honeycomb has a webinar on agents
+  using production feedback. It fits the lesson's second half, asking
+  whether a change to a skill, handoff or review would have caught the
+  problem sooner, and has little competition.
+- Avoid: "technical debt" head terms (huge and generic); keep tech debt
+  as a section that links forward.
+
+Title idea: "Feedback: AI Bug Triage and Retrospectives That Improve
+the Team".
+
+* Learning outcome
+The reader can turn production evidence into the next plan and into a
+change in how the team (people, agents, skills, reviews) works.
+
+* Outline
+1. *Closing the loop.* Feedback is the step that makes the delivery
+   loop a loop. Back to the Lesson 1 diagram.
+2. *Collect.* User reports, logs, usage data. Where each lands.
+3. *Triage.* Reproduce, classify (bug, feature request, question),
+   route, prioritize. What an agent can do (gather logs, try to
+   reproduce, draft the issue) and what a person decides (priority).
+4. *Into the backlog.* Findings become planning input for Lesson 2;
+   feature requests go through the same requirements interview.
+5. *Technical debt.* Recorded during development (Lesson 4), weighed
+   here against features.
+6. *Retrospectives on the system.* For each escaped bug: would a
+   change to a skill, handoff, test or review have caught it sooner?
+   Change one thing and check whether it helped on comparable tasks.
+7. *Measuring the team.* A few measures that reflect delivery, not
+   activity: lead time, change failure rate, time to restore, and for
+   agents, cost and human interventions per task.
+8. *Common pitfalls.* Feedback that never reaches planning; blaming
+   the model instead of the process; changing several skills at once
+   so nobody knows what helped; memory that keeps a wrong lesson.
+
+* Where AI fits
+- Concepts introduced here: memory (what survives between tasks and
+  how it's corrected) and evaluation (did a change to an agent or
+  skill improve results).
+- Agents as triage assistants and as subjects of the retrospective.
+
+* Example
+- agency journal and =agency metrics=: the journal records each step
+  of a run, and =agency metrics= summarizes its time, tokens and cost
+  (a value the journal didn't record counts as unknown, not zero). The
+  workflow design also asks for failures and human interventions to be
+  recorded. That's the raw material for a retrospective on the agents.
+- A real escaped bug from Trader or rustyeddy.com traced back to the
+  step that could have caught it. The Lesson 1 article mistake could
+  be revisited here as a worked retrospective.
+
+* Asset
+Retrospective template for a mixed team: the escaped problem, where it
+could have been caught, the one change, and how to tell if it worked.
+
+* Links
+- Lesson 2 (planning), Lesson 4 (tech debt).

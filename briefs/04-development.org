@@ -1,0 +1,65 @@
+#+title: Lesson 4 brief: Development (Agile)
+
+* Target phrases
+- *Primary: delegate coding tasks to AI agents* (also "how to delegate
+  tasks to AI coding agents"). Medium volume and rising (estimate),
+  low to medium competition. Results are dev.to, The New Stack, DZone
+  ("AI delegation lifecycle"), Blackbox and Verdent vendor guides, and
+  a Substack on "AI-ready tasks". The lesson's angle, a clear test for
+  success before the agent starts, is what most of them skip.
+- *Secondary: agentic coding workflow.* Medium to high volume
+  (estimate), medium to high competition: Augment Code, Kilo, Codegen,
+  freeCodeCamp, OpenAI's Codex guide. Use it in a section heading and
+  the meta description; don't expect page one soon.
+- Avoid: "test driven development with AI" (existing TDD article),
+  "acceptance criteria" alone (huge, generic product-management query).
+
+Title idea: "Development: How to Delegate Coding Tasks to AI Agents".
+
+* Learning outcome
+The reader can hand one task to a developer, human or agent, with
+acceptance criteria and a test plan written first, and run the code,
+test, debug loop to a result someone else can verify.
+
+* Outline
+1. *Pick the task.* From the board built in Lesson 3. Small enough to
+   review in one sitting; one reason to change.
+2. *Write the test for success first.* Acceptance criteria in plain
+   words, then the test plan. Link to the TDD article for the method;
+   teach the delegation part here.
+3. *Branch.* One task, one branch. Short.
+4. *The task card an agent can execute.* Context, constraints, done
+   criteria, what to ask about. Link to From Use Cases to Task Cards.
+5. *The code, test, debug loop.* Developer and tester roles; when they
+   should be separate agents (different context or independent
+   judgment) and when one is enough.
+6. *Orchestration.* Who delegates, who waits, who retries, and who
+   hands work back when it fails. Budgets and limits on calls, tokens
+   and cost.
+7. *When the agent must stop and ask.* Ambiguity, scope creep,
+   permissions it doesn't have.
+8. *Common pitfalls.* Tests written after the code to match it; agents
+   editing tests to pass; one giant task; no limit on retries.
+
+* Where AI fits
+- Concepts introduced here: orchestration, verification.
+- Agent as developer, a second agent or deterministic checks as
+  tester. The lead owns the acceptance criteria.
+
+* Example
+- agency orchestration controller: holds workflow state, picks a role
+  and model by policy, hands over a bounded context package, runs with
+  timeout, retry and budget limits, then checks the result against
+  real artifacts. "Test results take precedence over agent
+  self-reports."
+- agency workflow limits block: max calls, tokens, cost and tool calls
+  per run.
+- agency =sdlc-go-coder= skill and =launcher/sdlc_develop.py= for the
+  developer step on a real Go issue.
+
+* Asset
+Delegation task card template: acceptance criteria, test plan, context,
+stop-and-ask conditions.
+
+* Links
+- /software/test-driven-software-development/, /software/use-cases-to-tasks/

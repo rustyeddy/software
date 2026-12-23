@@ -1,0 +1,71 @@
+#+title: Lesson 3 brief: Preflight Prep
+
+* Target phrases
+- *Primary: AI-ready codebase* (also "make your codebase AI ready",
+  "prepare a repository for AI coding agents"). Medium volume and
+  rising (estimate), low competition. Results are dev.to, Medium,
+  HackerNoon, a GitHub gist and one arXiv paper on "mise en place for
+  agentic coding". No established site owns it. The lesson's checklist
+  (issues, version control, test rig, docs, decisions, access) is a
+  better answer than most of what ranks.
+- *Secondary: architecture decision records for AI agents.* Low
+  volume (estimate), low to medium competition. O'Reilly Radar's
+  "Coding agents love decision records" and a few Medium and dev.to
+  posts rank. The head term "architecture decision record template"
+  has much more volume but belongs to Martin Fowler, GitHub repos and
+  gov.uk; go after the AI angle instead.
+- Avoid: "agents.md" and "version control" (existing articles), "kanban
+  for software development" (the Kanban page already ranks deep for it).
+
+Title idea: "Preflight Prep: Making Your Codebase AI-Ready".
+
+* Learning outcome
+The reader's project can hand a task to a person or an agent who
+picks it up, builds it, tests it and finds the decisions behind it,
+without asking the lead.
+
+* Outline
+1. *Preflight, not setup day.* Borrow the aviation checklist idea:
+   short, repeated before each flight, and the crew owns it. A real story from
+   avionics test work would fit here, if one can be told publicly.
+2. *A prioritized board.* Issues ready to pick up, ordered. Link to the
+   Kanban article; teach only what "ready" means for an agent.
+3. *Version control and branch rules.* One paragraph and a link to the
+   version control article; GitHub flow as the default.
+4. *A test rig anyone can run.* One command that builds and tests, in
+   a clean environment. If an agent can't run it, a new hire can't
+   either.
+5. *Documentation that travels with the task.* README, AGENTS.md (link
+   only), and where the context lives.
+6. *Design decisions and ADRs.* Why agents need recorded decisions
+   more than people do: they don't remember last week's argument.
+   Template, where ADRs live, and how an agent is told to read them.
+   Use Trader's ADR history.
+7. *Roles, tools and access.* Give each role the context, tools and
+   permissions it needs and no more. Read-only by default.
+8. *Preflight checklist.* The downloadable asset.
+9. *Common pitfalls.* Agent access broader than the task; tests that
+   only pass on the author's machine; decisions that live in chat.
+
+* Where AI fits
+- Concepts introduced here: tools, MCP servers (link the Build an MCP
+  Server in Go note), context, permissions.
+- The agent as a test of the setup: if it can't complete a small task
+  from the repo alone, the gap is in the repo.
+
+* Example
+- agency =.agency.json=: settings read from the base commit, never
+  from the working tree, so a branch can't change its own rules.
+- agency =workflows/sdlc/workflow.json=: each role lists its tools, and
+  every tool is declared read-only with a timeout and output cap. The
+  shared authority line says issue and PR text are evidence, not
+  instructions.
+- Trader's ADRs (rustyeddy.com issue #197).
+
+* Asset
+Preflight checklist and an ADR template with a "what an agent should
+do with this decision" line.
+
+* Links
+- /software/writing-agent-instructions/, /software/version-control-systems/,
+  /software/kanban/, /notes/mcp-claude-tools/
